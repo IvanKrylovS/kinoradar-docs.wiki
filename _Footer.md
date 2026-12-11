@@ -1,1 +1,1 @@
-Кинорадар · [Оглавление](https://github.com/IvanKrylovS/kinoradar-docs/wiki/Home) · [Карта переноса](https://github.com/IvanKrylovS/kinoradar-docs/wiki/%D0%9A%D0%B0%D1%80%D1%82%D0%B0-%D0%BF%D0%B5%D1%80%D0%B5%D0%BD%D0%BE%D1%81%D0%B0)
+Кинорадар · [Оглавление](https://github.com/IvanKrylovS/kinoradar-docs/wiki/Home) · [Карта переноса](https://github.com/IvanKrylovS/kinoradar-docs/wiki/%D0%9A%D0%B0%D1%80%D1%82%D0%B0-%D0%BF%D0%B5%D1%80%D0%B5%D0%BD%D0%BE%D1%81%D0%B0) · Последний перенос: 12.12.2026, 04:00 (Самара, UTC+4)
